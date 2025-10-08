@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OKSİJEN VİNÇ | Yakında Yayında</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #0c1a2b, #223a58);
+      color: white;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3em;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.3em;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+    .loader {
+      width: 60px;
+      height: 60px;
+      border: 6px solid rgba(255, 255, 255, 0.2);
+      border-top-color: #00c3ff;
+      border-radius: 50%;
+      animation: spin 1.2s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9em;
+      color: rgba(255,255,255,0.6);
+    }
+  </style>
+</head>
+<body>
+  <h1>OKSİJEN VİNÇ</h1>
+  <p>Yeni web sitemiz hazırlanıyor... Yakında yayında!</p>
+  <div class="loader"></div>
+  <footer>© 2025 OKSİJEN VİNÇ</footer>
+</body>
+</html>
